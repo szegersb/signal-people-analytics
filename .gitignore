@@ -1,0 +1,32 @@
+# Datos (se preservan las carpetas con .gitkeep)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Variables de entorno
+.env
+
+# Entornos virtuales
+.venv/
+venv/
+ENV/
+
+# Byte-compiled / cache de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Distribución / empaquetado
+build/
+dist/
+*.egg-info/
+
+# Archivos de sistema e IDEs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
